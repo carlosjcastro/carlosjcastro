@@ -10,8 +10,8 @@
 
 </div>
 
-Software Developer y Azure AI Engineer radicado en Argentina.
-Certificado por Microsoft (AI-102 · AI-900 · AZ-900) y por el ITBA · Microsoft Student Ambassador 2026.
+Software Developer radicado en Argentina.
+Certificado por Microsoft (AI-102 - AI-900 - AZ-900) y por el ITBA · Microsoft Student Ambassador 2026.
 Actualmente cursando Diseño de Software en la Universidad Nacional de Catamarca.
 
 Construyo aplicaciones web e integro inteligencia artificial en productos que tienen que funcionar en producción.
