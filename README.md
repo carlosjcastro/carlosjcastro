@@ -19,7 +19,7 @@ Mi foco está en arquitectura limpia, impacto real y hacer que las cosas complej
 
 <div align="center">
 
-[Portfolio](https://carlosjcastrog.com) · [LinkedIn](https://linkedin.com/in/carlosjcastrog) · [Certificaciones](https://certificar.carlosjcastrog.com) · [carlosjcastrog.dev@gmail.com](mailto:carlosjcastrog.dev@gmail.com)
+[Portfolio](https://carlosjcastrog.com) · [LinkedIn](https://linkedin.com/in/carlosjcastrog) · [Certificaciones](https://certificar.carlosjcastrog.com) · [hi@carlosjcastrog.com](mailto:hi@carlosjcastrog.com)
 
 </div>
 
